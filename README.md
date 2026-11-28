@@ -7,7 +7,7 @@
 The root of this repository contains `brightcrew-source.zip`. This archive includes the complete source tree (131 entries).
 
 **Verification:**
-- **SHA256:** `8ad4e501b749d476a46082d7d8cd0cc5102d953ee56276da555fda5bd953cf4e`
+- **SHA256:** `c4e1ba267b38088961dc490093eb6aff8751addfc22fdc17c95e748ea7e6e8e6`
 - **Download Link:** [brightcrew-source.zip](https://github.com/davidhensleyii/brightcrew-small-business-dashboard/raw/refs/heads/main/brightcrew-source.zip)
 
 ### Quick Start (Local Development)
